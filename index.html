@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="GK Express Packers & Movers — professional home, office and vehicle relocation services in Hyderabad and across India.">
+    <title>GK Express Packers & Movers | Hyderabad & All India</title>
+    <style>
+        :root {
+            --gold: #d6ad55;
+            --gold2: #f3d58b;
+            --black: #090a0c;
+            --panel: #141619;
+            --muted: #a9abb0;
+            --white: #f8f7f3
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            margin: 0;
+            background: var(--black);
+            color: var(--white);
+            font-family: Inter, Arial, sans-serif;
+            line-height: 1.6
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        .wrap {
+            width: min(1140px, 92%);
+            margin: auto
+        }
+
+        .top {
+            border-bottom: 1px solid #292929;
+            background: #070809;
+            font-size: 13px;
+            color: #c9c9c9
+        }
+
+        .top .wrap {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 9px 0;
+            flex-wrap: wrap
+        }
+
+        .gold {
+            color: var(--gold)
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: #0b0c0eee;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #252525
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 78px;
+            gap: 20px
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 900;
+            letter-spacing: .5px
+        }
+
+        .logo {
+            width: 46px;
+            height: 46px;
+            border: 2px solid var(--gold);
+            display: grid;
+            place-items: center;
+            color: var(--gold);
+            font-size: 19px;
+            font-weight: 900;
+            transform: skew(-7deg)
+        }
+
+        .brand small {
+            display: block;
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: var(--muted);
+            font-weight: 600
+        }
+
+        .links {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            font-size: 14px;
+            color: #ddd
+        }
+
+        .links a:hover {
+            color: var(--gold)
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--gold2), var(--gold));
+            color: #15120a;
+            padding: 13px 20px;
+            border-radius: 3px;
+            font-weight: 800;
+            font-size: 13px;
+            letter-spacing: .3px;
+            border: 0;
+            cursor: pointer
+        }
+
+        .btn.outline {
+            background: transparent;
+            color: var(--gold);
+            border: 1px solid var(--gold)
+        }
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(90deg, #090a0cf5 0%, #090a0cdb 48%, #090a0c55 100%), url('https://images.unsplash.com/photo-1600518464441-9154a4dea21b?auto=format&fit=crop&w=2000&q=85') center/cover
+        }
+
+        .hero:after {
+            content: '';
+            position: absolute;
+            inset: auto 0 0;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent)
+        }
+
+        .hero .wrap {
+            position: relative;
+            z-index: 1;
+            padding: 112px 0 118px
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-size: 12px
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 6vw, 72px);
+            line-height: 1.05;
+            max-width: 760px;
+            margin: 18px 0
+        }
+
+        .hero h1 span {
+            color: var(--gold)
+        }
+
+        .hero p {
+            max-width: 590px;
+            color: #d0d0d0;
+            font-size: 17px;
+            margin-bottom: 28px
+        }
+
+        .actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .trust {
+            display: flex;
+            gap: 28px;
+            flex-wrap: wrap;
+            margin-top: 52px;
+            color: #ddd;
+            font-size: 13px
+        }
+
+        .trust strong {
+            display: block;
+            color: var(--gold);
+            font-size: 20px
+        }
+
+        .section {
+            padding: 82px 0
+        }
+
+        .section.light {
+            background: #101214
+        }
+
+        .heading {
+            max-width: 650px;
+            margin-bottom: 36px
+        }
+
+        .heading h2 {
+            font-size: clamp(29px, 4vw, 43px);
+            line-height: 1.15;
+            margin: 10px 0
+        }
+
+        .heading p {
+            color: var(--muted)
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px
+        }
+
+        .service {
+            background: var(--panel);
+            border: 1px solid #292b2d;
+            padding: 26px;
+            min-height: 205px;
+            transition: .2s
+        }
+
+        .service:hover {
+            border-color: var(--gold);
+            transform: translateY(-3px)
+        }
+
+        .ico {
+            font-size: 28px;
+            color: var(--gold)
+        }
+
+        .service h3 {
+            margin: 12px 0 6px
+        }
+
+        .service p {
+            color: var(--muted);
+            font-size: 14px;
+            margin: 0
+        }
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center
+        }
+
+        .photo {
+            min-height: 390px;
+            background: linear-gradient(0deg, #08090b55, #08090b11), url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1200&q=85') center/cover;
+            border: 1px solid #333;
+            position: relative
+        }
+
+        .photo:after {
+            content: 'MOVE WITH CONFIDENCE';
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            background: #0a0b0ddd;
+            border-left: 3px solid var(--gold);
+            padding: 12px 16px;
+            font-weight: 800;
+            letter-spacing: 1px
+        }
+
+        .checks {
+            list-style: none;
+            padding: 0;
+            color: #ddd
+        }
+
+        .checks li {
+            margin: 12px 0
+        }
+
+        .checks li:before {
+            content: '✓';
+            color: var(--gold);
+            font-weight: 900;
+            margin-right: 10px
+        }
+
+        .band {
+            background: linear-gradient(110deg, #1b1710, #101214);
+            border-top: 1px solid #4b3b1d;
+            border-bottom: 1px solid #4b3b1d
+        }
+
+        .band .wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+            padding: 38px 0
+        }
+
+        .band h2 {
+            margin: 0;
+            font-size: clamp(24px, 3vw, 34px)
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px
+        }
+
+        .step {
+            border-top: 2px solid var(--gold);
+            padding: 20px;
+            background: #151719
+        }
+
+        .step b {
+            color: var(--gold);
+            font-size: 13px;
+            letter-spacing: 1px
+        }
+
+        .step h3 {
+            margin: 9px 0 4px
+        }
+
+        .step p {
+            font-size: 13px;
+            color: var(--muted);
+            margin: 0
+        }
+
+        .contact {
+            display: grid;
+            grid-template-columns: .9fr 1.1fr;
+            gap: 35px
+        }
+
+        .details {
+            background: #141619;
+            border: 1px solid #292b2d;
+            padding: 28px
+        }
+
+        .details p {
+            color: #ccc
+        }
+
+        .details strong {
+            color: var(--gold)
+        }
+
+        form {
+            background: #141619;
+            border: 1px solid #292b2d;
+            padding: 28px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 14px;
+            background: #0b0d0f;
+            border: 1px solid #333;
+            color: #fff;
+            font: inherit;
+            border-radius: 2px
+        }
+
+        textarea {
+            grid-column: 1/-1;
+            min-height: 110px;
+            resize: vertical
+        }
+
+        form button {
+            grid-column: 1/-1
+        }
+
+        footer {
+            border-top: 1px solid #292929;
+            padding: 28px 0;
+            color: #999;
+            font-size: 13px
+        }
+
+        footer .wrap {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            flex-wrap: wrap
+        }
+
+        .mobile {
+            display: none
+        }
+
+        @media(max-width:800px) {
+            .links {
+                display: none
+            }
+
+            .mobile {
+                display: inline-block
+            }
+
+            .hero .wrap {
+                padding: 80px 0
+            }
+
+            .grid {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .about,
+            .contact {
+                grid-template-columns: 1fr
+            }
+
+            .photo {
+                min-height: 280px
+            }
+
+            .steps {
+                grid-template-columns: 1fr 1fr
+            }
+
+            .band .wrap {
+                align-items: flex-start;
+                flex-direction: column
+            }
+        }
+
+        @media(max-width:520px) {
+
+            .grid,
+            .steps {
+                grid-template-columns: 1fr
+            }
+
+            .hero p {
+                font-size: 15px
+            }
+
+            .section {
+                padding: 60px 0
+            }
+
+            .top .wrap {
+                font-size: 11px
+            }
+
+            form {
+                grid-template-columns: 1fr
+            }
+
+            form>* {
+                grid-column: 1/-1
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top">
+        <div class="wrap"><span>Hyderabad • Door-to-door relocation across India</span><span>Call: <a class="gold"
+                    href="tel:+916304522693">+91 63045 22693</a></span></div>
+    </div>
+    <header>
+        <div class="wrap nav"><a class="brand" href="#home"><span class="logo">GK</span><span>GK EXPRESS<small>PACKERS
+                        &amp; MOVERS</small></span></a>
+            <nav class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a
+                    href="#process">How It Works</a><a href="#contact">Contact</a></nav><a class="btn"
+                href="#contact">GET A FREE QUOTE</a>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="wrap">
+                <div class="eyebrow">Reliable • Secure • On time</div>
+                <h1>Moving Made <span>Simple.</span><br>Every Mile.</h1>
+                <p>From a single room to an entire office, GK Express Packers &amp; Movers makes relocation easier with
+                    careful packing, dependable transport and door-to-door support.</p>
+                <div class="actions"><a class="btn" href="#contact">PLAN YOUR MOVE</a><a class="btn outline"
+                        href="https://wa.me/916304522693?text=Hello%20GK%20Express%2C%20I%20need%20a%20moving%20quote."
+                        target="_blank" rel="noopener">WHATSAPP US</a></div>
+                <div class="trust">
+                    <div><strong>Door to Door</strong>Convenient service</div>
+                    <div><strong>Pan India</strong>Local &amp; long distance</div>
+                    <div><strong>Care First</strong>Handled with attention</div>
+                </div>
+            </div>
+        </section>
+        <section class="section" id="services">
+            <div class="wrap">
+                <div class="heading">
+                    <div class="eyebrow">What we do</div>
+                    <h2>Complete Relocation <span class="gold">Solutions</span></h2>
+                    <p>Practical moving services for homes, businesses and vehicles — planned around your schedule and
+                        requirements.</p>
+                </div>
+                <div class="grid">
+                    <div class="service">
+                        <div class="ico">⌂</div>
+                        <h3>House Shifting</h3>
+                        <p>Careful packing and transport for household goods, furniture and personal belongings.</p>
+                    </div>
+                    <div class="service">
+                        <div class="ico">▤</div>
+                        <h3>Office Relocation</h3>
+                        <p>Organised office moves for furniture, equipment, files and workplace essentials.</p>
+                    </div>
+                    <div class="service">
+                        <div class="ico">▣</div>
+                        <h3>Packing &amp; Moving</h3>
+                        <p>Thoughtful packing support to help protect your items throughout the journey.</p>
+                    </div>
+                    <div class="service">
+                        <div class="ico">➤</div>
+                        <h3>Vehicle Transportation</h3>
+                        <p>Convenient transportation arrangements for cars and two-wheelers.</p>
+                    </div>
+                    <div class="service">
+                        <div class="ico">⇄</div>
+                        <h3>Domestic Relocation</h3>
+                        <p>Moving support from Hyderabad to destinations across India and back.</p>
+                    </div>
+                    <div class="service">
+                        <div class="ico">▱</div>
+                        <h3>Loading &amp; Unloading</h3>
+                        <p>Support with handling, loading and unloading for a smoother move.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section light" id="about">
+            <div class="wrap about">
+                <div class="photo" role="img" aria-label="Moving and relocation service"></div>
+                <div>
+                    <div class="eyebrow">About GK Express</div>
+                    <h2>We take the stress out of <span class="gold">moving.</span></h2>
+                    <p style="color:var(--muted)">At GK Express Packers &amp; Movers, our goal is to make every
+                        relocation straightforward and dependable. Based in Hyderabad, we serve customers moving within
+                        the city and to destinations across India.</p>
+                    <ul class="checks">
+                        <li>Friendly coordination from enquiry to delivery</li>
+                        <li>Careful handling of household and office goods</li>
+                        <li>Moving plans based on your requirements</li>
+                        <li>Hyderabad service with pan-India reach</li>
+                    </ul><a class="btn" href="#contact">TALK TO OUR TEAM</a>
+                </div>
+            </div>
+        </section>
+        <section class="band">
+            <div class="wrap">
+                <h2>Planning a move? <span class="gold">Let's make it easy.</span></h2><a class="btn"
+                    href="tel:+916304522693">CALL 63045 22693</a>
+            </div>
+        </section>
+        <section class="section" id="process">
+            <div class="wrap">
+                <div class="heading">
+                    <div class="eyebrow">Simple process</div>
+                    <h2>Your move in <span class="gold">four steps</span></h2>
+                    <p>Get in touch and we'll help you plan the next step.</p>
+                </div>
+                <div class="steps">
+                    <div class="step"><b>01 / ENQUIRE</b>
+                        <h3>Tell us your move</h3>
+                        <p>Share pickup, destination and moving needs.</p>
+                    </div>
+                    <div class="step"><b>02 / PLAN</b>
+                        <h3>Get a quote</h3>
+                        <p>Discuss your requirements and service details.</p>
+                    </div>
+                    <div class="step"><b>03 / MOVE</b>
+                        <h3>Pack &amp; transport</h3>
+                        <p>Coordinate packing, handling and transportation.</p>
+                    </div>
+                    <div class="step"><b>04 / DELIVER</b>
+                        <h3>Reach your new place</h3>
+                        <p>Complete delivery and make your move.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section light" id="contact">
+            <div class="wrap">
+                <div class="heading">
+                    <div class="eyebrow">Get in touch</div>
+                    <h2>Request a <span class="gold">free quote</span></h2>
+                    <p>Tell us a little about your move. Your message will open in WhatsApp so our team can respond.</p>
+                </div>
+                <div class="contact">
+                    <div class="details">
+                        <h3>GK EXPRESS PACKERS &amp; MOVERS</h3>
+                        <p><strong>Phone / WhatsApp</strong><br><a href="tel:+916304522693">+91 63045 22693</a></p>
+                        <p><strong>Email</strong><br><a
+                                href="mailto:gkexpresspackersandpovers@gmail.com">gkexpresspackersandpovers@gmail.com</a>
+                        </p>
+                        <p><strong>Address</strong><br>Sikh Village, Bowenpally, Hyderabad – 500009</p>
+                        <p><strong>Service area</strong><br>Hyderabad and all India</p><a class="btn outline"
+                            href="https://wa.me/916304522693" target="_blank" rel="noopener">CHAT ON WHATSAPP</a>
+                    </div>
+                    <form id="quote"><input name="name" placeholder="Your name" required><input name="phone"
+                            placeholder="Phone number" required><input name="from" placeholder="Moving from"
+                            required><input name="to" placeholder="Moving to" required><select name="service">
+                            <option>House shifting</option>
+                            <option>Office relocation</option>
+                            <option>Packing & moving</option>
+                            <option>Vehicle transportation</option>
+                            <option>Other</option>
+                        </select><input name="date" placeholder="Preferred moving date (optional)"><textarea
+                            name="message" placeholder="Tell us about your moving requirements"></textarea><button
+                            class="btn" type="submit">SEND ENQUIRY ON WHATSAPP →</button></form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap"><span>© <span id="year"></span> GK Express Packers &amp; Movers. All rights
+                reserved.</span><span>Moving Hyderabad • Moving India</span></div>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear(); document.getElementById('quote').addEventListener('submit', function (e) { e.preventDefault(); const d = new FormData(this); const msg = `Hello GK Express Packers & Movers, I need a quote.\nName: ${d.get('name')}\nPhone: ${d.get('phone')}\nMoving from: ${d.get('from')}\nMoving to: ${d.get('to')}\nService: ${d.get('service')}\nPreferred date: ${d.get('date') || 'Not specified'}\nDetails: ${d.get('message') || 'Not provided'}`; window.open('https://wa.me/916304522693?text=' + encodeURIComponent(msg), '_blank') });</script>
+</body>
+
+</html>
